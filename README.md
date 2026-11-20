@@ -3,8 +3,12 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3500&pause=600&color=58A6FF&center=true&vCenter=true&width=700&height=60&lines=Hi%2C+I'm+Wandi+(Soehom) " alt="Hi, I'm Wandi" />
 
   <p>
-    <b>Android · Firmware & Tools</b><br/>
-    <i>I am interested in building tools to make it more practical to run on Android.</i>
+</br>
+    <i> Hobbyist Developer | Android & Open Source | focused on building practical Android applications and open-source tools.
+
+Working on Android development, firmware utilities, and software projects.
+
+</i>
   </p>
 
   [![GitHub followers](https://img.shields.io/github/followers/soe1hom-arch?style=flat-square&logo=github&label=Followers&color=58a6ff)](https://github.com/soe1hom-arch)
