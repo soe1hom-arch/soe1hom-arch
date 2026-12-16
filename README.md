@@ -18,12 +18,12 @@ Working on Android development, firmware utilities, and software projects.
 
 ---
 
-## ✏️ Contributions
-- These projects are open source; contributions from anyone are always welcome.
+## 📝 Contributions
+- These [projects](https://github.com/soe1hom-arch?tab=repositories) are open source; contributions from anyone are always welcome.
 
 ---
 
-## 🧰 Tech Stack
+## 📜 Tech Stack
 
 <div align="center">
 
@@ -31,12 +31,12 @@ Working on Android development, firmware utilities, and software projects.
 
 </div>
 
-## 📦 Projects
+## 🖥 Projects
 Open **[Repository](https://github.com/soe1hom-arch?tab=repositories)** to see the projects I'm working on
 
 ---
 
-## 🤝 Collaborate
+## ✍️ Collaborate
 
 All repositories are open-source. Got an idea, a bug report, or just want to say hi?
 **[Open an issue](https://github.com/soe1hom-arch/AFFT-Toolkit/issues)** or submit a PR — pull requests are welcome.
@@ -45,5 +45,5 @@ All repositories are open-source. Got an idea, a bug report, or just want to say
 
 <div align="center">
 
-Soe1hom-Arch 
+Soehom 
 ---
