@@ -2,11 +2,9 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=900&color=C084FC&center=true&vCenter=true&width=760&height=64&lines=Wandi+(Soehom);Android+%7C+Firmware+%7C+ARM64+Tools;Kotlin+%C2%B7+Go+%C2%B7+C%2B%2B17+%C2%B7+OSS" alt="Typing Banner" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-soe1hom--arch-050507?style=for-the-badge&logo=github&logoColor=C084FC)](https://github.com/soe1hom-arch)
-[![Followers](https://img.shields.io/github/followers/soe1hom-arch?style=for-the-badge&logo=github&color=7E22CE)](https://github.com/soe1hom-arch)
-[![Kotlin](https://img.shields.io/badge/Kotlin-Android-090512?style=for-the-badge&logo=kotlin&logoColor=A855F7)](https://github.com/soe1hom-arch/soniclab)
-[![Go](https://img.shields.io/badge/Go-ARM64-090512?style=for-the-badge&logo=go&logoColor=C084FC)](https://github.com/soe1hom-arch/fwpatch)
-[![C++17](https://img.shields.io/badge/C%2B%2B17-AVB%20Validator-090512?style=for-the-badge&logo=cplusplus&logoColor=E9D5FF)](https://github.com/soe1hom-arch/Ceurape)
+<a href="https://github.com/soe1hom-arch">
+  <img src="./assets/badges-orbit.svg" alt="Animated Badges" width="100%" />
+</a>
 
 <br/>
 
