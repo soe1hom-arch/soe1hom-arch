@@ -19,9 +19,7 @@
 
 <br/><br/>
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=android,kotlin,go,cpp,python,linux,githubactions&theme=dark&perline=7" alt="Tech Stack" />
-</a>
+<img src="./assets/stack-bounce.webp" alt="Bouncing Tech Stack" width="100%" />
 
 <br/><br/>
 
