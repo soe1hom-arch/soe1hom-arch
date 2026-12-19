@@ -19,9 +19,11 @@
 
 <br/><br/>
 
-<img src="./assets/stack-bounce.webp" alt="Bouncing Tech Stack" width="100%" />
+<img src="./assets/stack-bounce.gif" alt="Bouncing Tech Stack" width="100%" />
 
 <br/><br/>
+
+**[SonicLab](https://github.com/soe1hom-arch/soniclab)** · **[fwpatch](https://github.com/soe1hom-arch/fwpatch)** · **[Ceurape](https://github.com/soe1hom-arch/Ceurape)** · **[Issues](https://github.com/soe1hom-arch/AFFT-Toolkit/issues)**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050507,50:6B21A8,100:050507&height=105&section=footer" width="100%" />
 
