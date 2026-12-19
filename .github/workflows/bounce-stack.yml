@@ -3,7 +3,7 @@ name: Render Bouncing Stack
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 3 * * 1" # Mingguan agar aset tetap segar
+    - cron: "0 3 * * 1"
 
 permissions:
   contents: write
@@ -14,6 +14,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Install librsvg
+        run: sudo apt-get update && sudo apt-get install -y librsvg2-bin
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -27,36 +30,33 @@ jobs:
         run: |
           mkdir -p assets .build/icons
           cat << 'EOF' > .build/render.py
-          import io
-          import math
+          import subprocess
           import requests
           from PIL import Image, ImageDraw, ImageFilter
 
           W, H = 1080, 300
-          FRAMES = 90
+          FRAMES = 120
           FPS = 30
+          SIZE = 76
 
           ICONS = [
-              ("android", 110, 45, 2.9, 2.1),
-              ("kotlin", 360, 175, -2.5, 2.4),
-              ("go", 610, 65, 2.7, -2.2),
-              ("cpp", 840, 150, -2.8, -1.9),
-              ("python", 240, 200, 2.2, -2.6),
-              ("linux", 720, 210, -2.4, 2.0),
+              ("android", 110, 45, 3.0, 2.2),
+              ("kotlin", 360, 175, -2.6, 2.5),
+              ("go", 610, 65, 2.8, -2.3),
+              ("cpp", 840, 150, -2.9, -2.0),
+              ("python", 240, 200, 2.3, -2.7),
+              ("linux", 720, 210, -2.5, 2.1),
           ]
 
-          # Kanvas dasar AMOLED + ungu gelap
+          # Kanvas AMOLED + glow ungu
           bg = Image.new("RGBA", (W, H), (5, 5, 7, 255))
-          draw = ImageDraw.Draw(bg)
-
-          # Glow ungu lembut di tengah
           glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
           gdraw = ImageDraw.Draw(glow)
           gdraw.ellipse((220, -40, 860, 340), fill=(107, 33, 168, 70))
           glow = glow.filter(ImageFilter.GaussianBlur(70))
           bg = Image.alpha_composite(bg, glow)
 
-          # Grid halus ala blueprint
+          # Grid halus + border ungu
           g = ImageDraw.Draw(bg)
           for x in range(0, W + 1, 90):
               g.line([(x, 0), (x, H)], fill=(168, 85, 247, 22), width=1)
@@ -64,62 +64,25 @@ jobs:
               g.line([(0, y), (W, y)], fill=(168, 85, 247, 22), width=1)
           g.rounded_rectangle((1, 1, W - 2, H - 2), radius=18, outline=(126, 34, 206, 150), width=2)
 
-          # Unduh ikon asli skillicons.dev
+          # Unduh & rasterize SVG asli skillicons.dev
           sprites = []
+          headers = {"User-Agent": "Mozilla/5.0"}
           for name, x, y, vx, vy in ICONS:
               url = f"https://skillicons.dev/icons?i={name}&theme=dark"
-              resp = requests.get(url, timeout=20)
+              resp = requests.get(url, headers=headers, timeout=20)
               resp.raise_for_status()
-              # skillicons mengembalikan SVG; konversi pakai cairosvg/resvg tidak dijamin tanpa paket sistem,
-              # jadi pakai PNG fallback dari simpleicons/devicons via API atau cek header
-              content = resp.content
-              img = None
-              if content[:8] == b"\x89PNG\r\n\x1a\n":
-                  img = Image.open(io.BytesIO(content)).convert("RGBA")
-              else:
-                  # Fallback raster dari cdn.simpleicons.org bila respons berupa SVG
-                  si_map = {
-                      "android": ("android", "3DDC84"),
-                      "kotlin": ("kotlin", "7F52FF"),
-                      "go": ("go", "00ADD8"),
-                      "cpp": ("cplusplus", "00599C"),
-                      "python": ("python", "3776AB"),
-                      "linux": ("linux", "FCC624"),
-                  }
-                  slug, color = si_map[name]
-                  si_url = f"https://cdn.simpleicons.org/{slug}/{color}"
-                  r2 = requests.get(si_url, timeout=20)
-                  r2.raise_for_status()
-                  # Render tile gelap dengan logo asli
-                  tile = Image.new("RGBA", (76, 76), (14, 8, 28, 255))
-                  tdraw = ImageDraw.Draw(tile)
-                  tdraw.rounded_rectangle((0, 0, 75, 75), radius=16, outline=(192, 132, 252, 160), width=2)
-                  # Simpan SVG sementara jika rsvg-convert tersedia
-                  with open(f".build/icons/{name}.svg", "wb") as f:
-                      f.write(r2.content)
-                  img = tile
-              img = img.resize((76, 76), Image.Resampling.LANCZOS)
-              sprites.append([img, float(x), float(y), float(vx), float(vy)])
 
-          # Coba rasterize SVG asli jika librsvg tersedia di runner
-          import subprocess, shutil
-          if shutil.which("rsvg-convert"):
-              for idx, (name, *_rest) in enumerate(ICONS):
-                  svg_path = f".build/icons/{name}.svg"
-                  png_path = f".build/icons/{name}.png"
-                  try:
-                      subprocess.run(
-                          ["rsvg-convert", "-w", "76", "-h", "76", svg_path, "-o", png_path],
-                          check=True,
-                      )
-                      logo = Image.open(png_path).convert("RGBA")
-                      tile = Image.new("RGBA", (84, 84), (12, 7, 24, 255))
-                      tdraw = ImageDraw.Draw(tile)
-                      tdraw.rounded_rectangle((0, 0, 83, 83), radius=18, outline=(192, 132, 252, 140), width=2)
-                      tile.alpha_composite(logo, (4, 4))
-                      sprites[idx][0] = tile
-                  except Exception:
-                      pass
+              svg_path = f".build/icons/{name}.svg"
+              png_path = f".build/icons/{name}.png"
+              with open(svg_path, "wb") as f:
+                  f.write(resp.content)
+
+              subprocess.run(
+                  ["rsvg-convert", "-w", str(SIZE), "-h", str(SIZE), svg_path, "-o", png_path],
+                  check=True,
+              )
+              img = Image.open(png_path).convert("RGBA")
+              sprites.append([img, float(x), float(y), float(vx), float(vy)])
 
           frames = []
           pad = 14
