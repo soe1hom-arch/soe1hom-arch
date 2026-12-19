@@ -2,9 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=900&color=C084FC&center=true&vCenter=true&width=760&height=64&lines=Wandi+(Soehom);Android+%7C+Firmware+%7C+ARM64+Tools;Kotlin+%C2%B7+Go+%C2%B7+C%2B%2B17+%C2%B7+OSS" alt="Typing Banner" />
 
-<a href="https://github.com/soe1hom-arch/soe1hom-arch/blob/main/assets/bounce-arena.svg">
-  <img src="./assets/bounce-arena.svg" alt="Bouncing Badges and Logos" width="100%" />
-</a>
+<img src="./assets/bounce-colored-stack.svg" alt="Bouncing Colored Tech Stack" width="100%" />
 
 <br/>
 
