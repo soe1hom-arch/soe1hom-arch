@@ -1,60 +1,23 @@
 <div align="center">
 
-<!-- Custom SVG Header: save as assets/hero.svg in soe1hom-arch/soe1hom-arch -->
-<img src="./assets/hero.svg" alt="Wandi (Soehom) — Android & Firmware Systems" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=900&color=C084FC&center=true&vCenter=true&width=760&height=64&lines=Wandi+(Soehom);Android+%7C+Firmware+%7C+ARM64+Tools;Kotlin+%C2%B7+Go+%C2%B7+C%2B%2B17+%C2%B7+OSS" alt="Typing Banner" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-soe1hom--arch-050507?style=for-the-badge&logo=github&logoColor=C084FC)](https://github.com/soe1hom-arch)
+[![Followers](https://img.shields.io/github/followers/soe1hom-arch?style=for-the-badge&logo=github&color=7E22CE)](https://github.com/soe1hom-arch)
+[![Kotlin](https://img.shields.io/badge/Kotlin-Android-090512?style=for-the-badge&logo=kotlin&logoColor=A855F7)](https://github.com/soe1hom-arch/soniclab)
+[![Go](https://img.shields.io/badge/Go-ARM64-090512?style=for-the-badge&logo=go&logoColor=C084FC)](https://github.com/soe1hom-arch/fwpatch)
+[![C++17](https://img.shields.io/badge/C%2B%2B17-AVB%20Validator-090512?style=for-the-badge&logo=cplusplus&logoColor=E9D5FF)](https://github.com/soe1hom-arch/Ceurape)
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-soe1hom--arch-090512?style=for-the-badge&logo=github&logoColor=C084FC&labelColor=050507)](https://github.com/soe1hom-arch)
-[![Followers](https://img.shields.io/github/followers/soe1hom-arch?style=for-the-badge&style=flat-square&logo=github&label=Followers&color=7E22CE)](https://github.com/soe1hom-arch)
-[![Profile](https://img.shields.io/badge/Profile-Open%20Source-1E1035?style=for-the-badge&color=A855F7)](https://github.com/soe1hom-arch?tab=repositories)
-
-</div>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=android,kotlin,go,cpp,python,linux,githubactions&theme=dark&perline=7" alt="Stack" />
+</a>
 
 <br/>
 
-> **Systems & Mobile Craft** — Building practical Android applications, firmware utilities, and open-source tooling with a focus on data integrity, low-level efficiency, and verifiable execution.
+**[SonicLab](https://github.com/soe1hom-arch/soniclab)** · **[fwpatch](https://github.com/soe1hom-arch/fwpatch)** · **[Ceurape](https://github.com/soe1hom-arch/Ceurape)** · **[Issues](https://github.com/soe1hom-arch/AFFT-Toolkit/issues)**
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050507,50:6B21A8,100:050507&height=110&section=footer" width="100%" />
 
-### Core Architecture & Stack
-
-| Layer | Technologies | Focus |
-| :--- | :--- | :--- |
-| **Mobile & Audio** | `Kotlin` · `Android` | Native apps & spatial audio processing |
-| **Systems & Tooling** | `Go` · `C++17` | Block-level delta patching, image inspection, & ARM64 CLIs |
-| **Automation & Env** | `Linux` · `Python` · `GitHub Actions` | Cross-compilation & automated integrity pipelines |
-
-<div align="center">
-  <br/>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=android,kotlin,go,cpp,python,linux&theme=dark&perline=6" alt="Tech stack" />
-  </a>
-</div>
-
----
-
-### Selected Repositories
-
-| Project | Role | Highlight |
-| :--- | :--- | :--- |
-| **[SonicLab](https://github.com/soe1hom-arch/soniclab)** | Android Audio App | Spatial audio experiments & background worker architecture in Kotlin |
-| **[fwpatch](https://github.com/soe1hom-arch/fwpatch)** | CLI Utility (Go / ARM64) | Block-level delta patching & AVB header/footer inspection with SHA-256 verification |
-| **[Ceurape](https://github.com/soe1hom-arch/Ceurape)** | Image Inspector (C++17) | Partition structure validation & Android Verified Boot footer checks |
-
-> Explore all active repositories at **[soe1hom-arch Repositories](https://github.com/soe1hom-arch?tab=repositories)**.
-
----
-
-### Open Source & Collaboration
-
-All repositories are open source. Architecture notes, bug reports, and pull requests are always welcome:
-
-- **Issues & Feedback:** [AFFT-Toolkit Issues](https://github.com/soe1hom-arch/AFFT-Toolkit/issues) or directly inside each project repository
-- **Workflow Note:** Builds and integrity checks are validated across automated pipelines and real-device test runs
-
-<br/>
-
-<div align="center">
-  <img src="./assets/footer.svg" alt="Soehom Footer" width="100%" />
 </div>
