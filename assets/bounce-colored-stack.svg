@@ -19,7 +19,7 @@
     </filter>
   </defs>
 
-  <rect width="1080" height="340" rx="18" fill="url(#bg)" stroke="#7E22CE" stroke-opacity="0.55" stroke-width="1.5" />
+  <rect width="500" height="500" rx="18" fill="url(#bg)" stroke="#7E22CE" stroke-opacity="0.55" stroke-width="1.5" />
 
   <!-- 1. Android (Hijau #3DDC84) -->
   <g filter="url(#glow)">
